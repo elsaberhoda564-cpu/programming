@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مدونة هدى الصابر لتعلم البرمجة</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <h1>🚀 بوابة تكنولوجيا التعليم</h1>
+            <p>تعلم لغات البرمجة الأساسية لبناء أول موقع إلكتروني لك</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2 class="section-title">دروس تطوير الويب</h2>
+        
+        <div class="posts-grid">
+            <article class="card">
+                <div class="card-icon">HTML</div>
+                <h3>هيكلة المواقع</h3>
+                <p>تعرف على لغة التوصيف وكيفية بناء أساسات صفحات الويب.</p>
+                <a href="index2.html" class="btn">ابدأ الدرس الآن</a>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">CSS</div>
+                <h3>تنسيق المواقع</h3>
+                <p>تعلم كيفية إضافة الألوان، الخطوط، والجماليات لموقعك الخاص.</p>
+                <a href="index3.html" class="btn">ابدأ الدرس الآن</a>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">JS</div>
+                <h3>تفاعل المواقع</h3>
+                <p>اجعل موقعك حيوياً وتفاعلياً باستخدام لغة البرمجة جافا سكريبت.</p>
+                <a href="index4.html" class="btn">ابدأ الدرس الآن</a>
+            </article>
+        </div>
+    </main>
+    <section class="quiz-section">
+    <h3>📝 اختبر معلوماتك:</h3>
+    <div class="quiz-card">
+        <p id="question-text">ما هي اللغة المسؤولة عن "هيكلة" محتوى صفحة الويب؟</p>
+        <div class="options">
+            <button class="quiz-btn" onclick="checkAnswer(false, this)">CSS</button>
+            <button class="quiz-btn" onclick="checkAnswer(true, this)">HTML</button>
+            <button class="quiz-btn" onclick="checkAnswer(false, this)">JavaScript</button>
+        </div>
+        <p id="feedback" class="feedback-msg"></p>
+    </div>
+    <a href="index5.html" class="btn" style="background:#10b981; margin-top:20px; display:block; width:fit-content; margin-right:auto; margin-left:auto;">انتقل للاختبار الشامل 📝</a>
+</section>
+
+    <footer>
+        <p>حقوق النشر © 2026 | هدى محمد الصابر - تكنولوجيا التعليم</p>
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+</html>

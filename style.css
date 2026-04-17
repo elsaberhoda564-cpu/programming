@@ -1,0 +1,323 @@
+/* الإعدادات الأساسية */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    transition: all 0.3s ease;
+}
+
+body {
+    font-family: 'Tajawal', sans-serif;
+    background-color: #f4f7f9; /* رمادي فاتح مريح للعين */
+    color: #2c3e50;
+    line-height: 1.6;
+    direction: rtl;
+}
+
+/* الهيدر بألوان تكنولوجيا التعليم (Deep Blue & Cyber Green) */
+header {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #10b981 100%);
+    color: white;
+    padding: 100px 20px;
+    text-align: center;
+    margin-bottom: 50px;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.2);
+}
+
+header h1 { 
+    font-size: 3rem; 
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+header p {
+    font-size: 1.2rem;
+    color: #ecfdf5; /* أخضر فاتح جداً */
+}
+
+/* الحاوية الرئيسية */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 2.2rem;
+    color: #1e3a8a;
+    border-right: 5px solid #10b981; /* لمسة تكنولوجية جانبية */
+    padding-right: 15px;
+    display: inline-block;
+    width: 100%;
+}
+
+/* نظام الكروت المطوّر */
+.posts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: white;
+    padding: 40px 25px;
+    border-radius: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    text-align: center;
+    border-top: 4px solid #10b981; /* خط علوي أخضر تكنولوجي */
+    position: relative;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(16, 185, 129, 0.15);
+    border-top: 4px solid #1e3a8a;
+}
+
+.card-icon {
+    font-size: 35px;
+    background: #ecfdf5;
+    width: 80px;
+    height: 80px;
+    line-height: 80px;
+    margin: 0 auto 20px;
+    border-radius: 15px; /* حواف مربعة بسيطة تعطي شكلاً تقنياً */
+    color: #059669;
+    font-weight: bold;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 35px;
+    background: #1e3a8a;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px; /* أزرار بزوايا حادة قليلاً لأناقة أكثر */
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #10b981;
+    color: #064e3b;
+}
+
+/* الفوتر */
+footer {
+    background: #0f172a;
+    color: #94a3b8;
+    text-align: center;
+    padding: 40px;
+    margin-top: 80px;
+    border-top: 3px solid #10b981;
+}
+
+footer span {
+    color: #10b981;
+}
+/* تنسيق مطور للصفحات الداخلية (المقالات) */
+.article-body {
+    background-color: #f0f2f5;
+    min-height: 100vh;
+}
+
+.article-container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: white;
+    padding: 50px;
+    border-radius: 30px;
+    box-shadow: 0 20px 50px rgba(15, 23, 42, 0.1);
+    border-right: 8px solid #10b981; /* خط أخضر تكنولوجي عريض من الجانب */
+    position: relative;
+}
+
+.article-container h1 {
+    color: #1e3a8a;
+    font-size: 2.5rem;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #ecfdf5;
+    padding-bottom: 15px;
+}
+
+.article-container p {
+    font-size: 1.2rem;
+    color: #475569;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.article-container h3 {
+    color: #059669;
+    margin: 30px 0 15px 0;
+    display: flex;
+    align-items: center;
+}
+
+.article-container h3::before {
+    content: "◈";
+    margin-left: 10px;
+    color: #10b981;
+}
+
+.article-container ul {
+    list-style: none;
+    padding-right: 20px;
+}
+
+.article-container ul li {
+    background: #f8fafc;
+    margin-bottom: 10px;
+    padding: 15px;
+    border-radius: 12px;
+    border-right: 4px solid #1e3a8a;
+    font-weight: 500;
+}
+
+/* تنسيق نصيحة هدى (المستطيل الملون) */
+.hoda-tip {
+    background: linear-gradient(to left, #ecfdf5, #ffffff);
+    padding: 20px;
+    border-radius: 15px;
+    border-right: 5px solid #10b981;
+    margin-top: 40px;
+    font-style: italic;
+    color: #064e3b;
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.1);
+}
+
+/* زر العودة بشكل احترافي */
+.back-nav {
+    padding: 20px;
+    max-width: 900px;
+    margin: 20px auto 0;
+}
+
+.back-link {
+    text-decoration: none;
+    color: #1e3a8a;
+    font-weight: bold;
+    display: inline-flex;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.back-link:hover {
+    color: #10b981;
+    transform: translateX(5px);
+}
+/* تنسيق قسم الأسئلة */
+.quiz-section {
+    margin-top: 50px;
+    padding-top: 30px;
+    border-top: 2px dashed #10b981;
+}
+
+.quiz-card {
+    background: #f8fafc;
+    padding: 25px;
+    border-radius: 20px;
+    border: 1px solid #e2e8f0;
+}
+
+.options {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.quiz-btn {
+    padding: 12px 25px;
+    border: 2px solid #1e3a8a;
+    background: white;
+    color: #1e3a8a;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+    flex: 1;
+    min-width: 120px;
+}
+
+.quiz-btn:hover {
+    background: #1e3a8a;
+    color: white;
+}
+
+/* ألوان الإجابات */
+.correct {
+    background: #10b981 !important;
+    color: white !important;
+    border-color: #10b981 !important;
+}
+
+.wrong {
+    background: #ef4444 !important;
+    color: white !important;
+    border-color: #ef4444 !important;
+}
+
+.feedback-msg {
+    margin-top: 15px;
+    font-weight: bold;
+    text-align: center;
+    min-height: 24px;
+}
+/* تنسيقات صفحة الاختبار */
+.quiz-item {
+    background: #f8fafc;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    border: 1px solid #e2e8f0;
+}
+
+.question {
+    color: #1e3a8a !important;
+    margin-bottom: 20px !important;
+}
+
+.options-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.option-btn {
+    padding: 15px;
+    border: 2px solid #cbd5e1;
+    background: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.option-btn:hover {
+    border-color: #1e3a8a;
+    background: #f1f5f9;
+}
+
+.option-btn.correct {
+    background: #10b981 !important;
+    color: white !important;
+    border-color: #059669 !important;
+}
+
+.option-btn.wrong {
+    background: #ef4444 !important;
+    color: white !important;
+    border-color: #dc2626 !important;
+}
+
+.result-box {
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #1e3a8a;
+    margin-top: 30px;
+}

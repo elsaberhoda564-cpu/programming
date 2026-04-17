@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الاختبار الشامل | هدى الصابر</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body class="article-body">
+
+    <nav class="back-nav">
+        <a href="index.html" class="back-link">⬅ العودة للرئيسية</a>
+    </nav>
+
+    <main class="article-container">
+        <header style="text-align: center; margin-bottom: 40px;">
+            <h1 style="border: none;">🏆 الاختبار الشامل</h1>
+            <p>اختبري مستواكِ في لغات برمجة الويب الأساسية</p>
+        </header>
+
+        <div class="quiz-item">
+            <h3 class="question">1. أي لغة تُستخدم لإضافة "التفاعل" والحركة للموقع؟</h3>
+            <div class="options-grid">
+                <button class="option-btn" onclick="handleQuiz(this, 'wrong')">HTML</button>
+                <button class="option-btn" onclick="handleQuiz(this, 'wrong')">CSS</button>
+                <button class="option-btn" onclick="handleQuiz(this, 'correct')">JavaScript</button>
+            </div>
+        </div>
+
+        <div class="quiz-item">
+            <h3 class="question">2. الخاصية المسؤولة عن تغيير لون الخط في CSS هي:</h3>
+            <div class="options-grid">
+                <button class="option-btn" onclick="handleQuiz(this, 'correct')">color</button>
+                <button class="option-btn" onclick="handleQuiz(this, 'wrong')">background-color</button>
+                <button class="option-btn" onclick="handleQuiz(this, 'wrong')">font-family</button>
+            </div>
+        </div>
+
+        <div class="quiz-item">
+            <h3 class="question">3. ما هو الوسم الصحيح لإضافة رابط في HTML؟</h3>
+            <div class="options-grid">
+                <button class="option-btn" onclick="handleQuiz(this, 'wrong')">&lt;link&gt;</button>
+                <button class="option-btn" onclick="handleQuiz(this, 'correct')">&lt;a&gt;</button>
+                <button class="option-btn" onclick="handleQuiz(this, 'wrong')">&lt;href&gt;</button>
+            </div>
+        </div>
+
+        <div id="final-result" class="result-box"></div>
+    </main>
+
+    <script src="quiz-script.js"></script>
+</body>
+</html>
